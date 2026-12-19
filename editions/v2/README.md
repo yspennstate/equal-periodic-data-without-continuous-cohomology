@@ -1,11 +1,9 @@
 # Equal periodic data without continuous cohomology
 
-Joshua Paik, Yitzchak Shmalo
+Two rules move arrows around a torus. For every starting point on a closed orbit, an arrow comes back with exactly the same length and direction under both rules. Must a continuous change of coordinates make the two rules agree, step by step?
 
-## Abstract
+**No.** Near one point, removing a jump forces two scale factors to be equal. Near a second point the same factors have to be different. Section 4 explains why these requirements are incompatible.
 
-Two matrix rules can agree on every return along every periodic orbit and still admit no continuous change of coordinates between them. We construct such rules on the two-torus for any prescribed finite order of differentiability. A bounded measurable change of coordinates works everywhere.
+[Read the paper, second edition](main.pdf) · [LaTeX source](main.tex) · [Try the illustrated proof](https://yspennstate.github.io/math-brain/walks/equal-periodic/)
 
-[Paper](main.pdf) · [Source](main.tex) · [Reproducing the calculations](REPRODUCING.md)
-
-[First edition on Zenodo](https://doi.org/10.5281/zenodo.25408391) · [All editions on Zenodo](https://doi.org/10.5281/zenodo.25408390)
+[Reproduce the calculations](REPRODUCING.md) or compare the [program](verify.py) with its [recorded output](checks.txt).
