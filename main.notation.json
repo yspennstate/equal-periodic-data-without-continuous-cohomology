@@ -1,0 +1,149 @@
+{
+  "labels": {
+    "nt:base": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "nt:bumps": [
+      "3",
+      "2",
+      "section*.11"
+    ],
+    "nt:bunch": [
+      "3",
+      "2",
+      "section*.17"
+    ],
+    "nt:constants": [
+      "4",
+      "3",
+      "section*.20"
+    ],
+    "nt:cutoffs": [
+      "2",
+      "2",
+      "section*.9"
+    ],
+    "nt:ends": [
+      "3",
+      "2",
+      "section*.15"
+    ],
+    "nt:frames": [
+      "3",
+      "2",
+      "section*.14"
+    ],
+    "nt:growth": [
+      "3",
+      "2",
+      "section*.12"
+    ],
+    "nt:halves": [
+      "2",
+      "2",
+      "section*.8"
+    ],
+    "nt:mixing": [
+      "2",
+      "1",
+      "section*.6"
+    ],
+    "nt:oscillation": [
+      "4",
+      "3",
+      "section*.21"
+    ],
+    "nt:pairs": [
+      "2",
+      "1",
+      "section*.7"
+    ],
+    "nt:product": [
+      "1",
+      "1",
+      "section*.2"
+    ],
+    "nt:radius": [
+      "2",
+      "2",
+      "section*.10"
+    ],
+    "nt:reduction": [
+      "4",
+      "3",
+      "section*.19"
+    ],
+    "nt:regularity": [
+      "3",
+      "2",
+      "section*.16"
+    ],
+    "nt:statement": [
+      "1",
+      "1",
+      "section*.3"
+    ],
+    "nt:support": [
+      "3",
+      "2",
+      "section*.13"
+    ],
+    "nt:telescoping": [
+      "4",
+      "3",
+      "section*.18"
+    ],
+    "nt:torus": [
+      "2",
+      "1",
+      "section*.5"
+    ],
+    "nt:transfer": [
+      "1",
+      "1",
+      "section*.4"
+    ],
+    "sec:obstruction": [
+      "4",
+      "3",
+      "section.4"
+    ],
+    "sec:orbits": [
+      "2",
+      "1",
+      "section.2"
+    ],
+    "sec:question": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:shear": [
+      "3",
+      "2",
+      "section.3"
+    ]
+  },
+  "pdf": "9f48460f85068f4eb8e58dafae0c13a16f1a781e814c86e381da5c890a51b04f",
+  "review": {
+    "items": {
+      "70:p_0": {
+        "reason": "The fixed point p_0 is p_i of the first ordered pair, with the pair index i equal to zero in Section 2.",
+        "row": 17
+      },
+      "70:z_0": {
+        "reason": "The orbit center z_0 specializes the point z_i with index i equal to 0 from the ordered pairs in Section 2.",
+        "row": 18
+      },
+      "70:z_1": {
+        "reason": "The orbit center z_1 specializes the point z_i with index i equal to 1 from the ordered pairs in Section 2.",
+        "row": 18
+      }
+    },
+    "source": "5dcc98d121193d20bcffd822258d9c57801f8e1f0c3503d6078a495366956bff"
+  },
+  "source": "5dcc98d121193d20bcffd822258d9c57801f8e1f0c3503d6078a495366956bff",
+  "version": "1.0"
+}
