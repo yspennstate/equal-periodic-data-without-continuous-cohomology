@@ -1,0 +1,153 @@
+{
+  "labels": {
+    "nt:base": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "nt:bumps": [
+      "3",
+      "2",
+      "section*.11"
+    ],
+    "nt:bunch": [
+      "3",
+      "3",
+      "section*.17"
+    ],
+    "nt:constants": [
+      "4",
+      "4",
+      "section*.20"
+    ],
+    "nt:cutoffs": [
+      "2",
+      "2",
+      "section*.9"
+    ],
+    "nt:ends": [
+      "3",
+      "3",
+      "section*.15"
+    ],
+    "nt:frames": [
+      "3",
+      "3",
+      "section*.14"
+    ],
+    "nt:growth": [
+      "3",
+      "2",
+      "section*.12"
+    ],
+    "nt:halves": [
+      "2",
+      "2",
+      "section*.8"
+    ],
+    "nt:mixing": [
+      "2",
+      "2",
+      "section*.6"
+    ],
+    "nt:oscillation": [
+      "4",
+      "4",
+      "section*.21"
+    ],
+    "nt:pairs": [
+      "2",
+      "2",
+      "section*.7"
+    ],
+    "nt:product": [
+      "1",
+      "1",
+      "section*.2"
+    ],
+    "nt:radius": [
+      "2",
+      "2",
+      "section*.10"
+    ],
+    "nt:reduction": [
+      "4",
+      "3",
+      "section*.19"
+    ],
+    "nt:regularity": [
+      "3",
+      "3",
+      "section*.16"
+    ],
+    "nt:statement": [
+      "1",
+      "1",
+      "section*.3"
+    ],
+    "nt:support": [
+      "3",
+      "3",
+      "section*.13"
+    ],
+    "nt:telescoping": [
+      "4",
+      "3",
+      "section*.18"
+    ],
+    "nt:torus": [
+      "2",
+      "2",
+      "section*.5"
+    ],
+    "nt:transfer": [
+      "1",
+      "1",
+      "section*.4"
+    ],
+    "sec:obstruction": [
+      "4",
+      "3",
+      "section.4"
+    ],
+    "sec:orbits": [
+      "2",
+      "2",
+      "section.2"
+    ],
+    "sec:question": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:shear": [
+      "3",
+      "2",
+      "section.3"
+    ]
+  },
+  "pdf": "7675c903467564e4f45fe035e4895a055cb79b4ac68e31389be086bf9c22eb27",
+  "review": {
+    "items": {
+      "70:p_0": {
+        "reason": "The symbol p_0 is the backward limit in the ordered pair (p_0,q_0) of Section 2. Row 17 gives that pair explicitly and links to the paragraph defining its two fixed points.",
+        "row": 17
+      },
+      "70:p_1": {
+        "reason": "The symbol p_1 is the backward limit in the ordered pair (p_1,q_1) of Section 2. Row 17 gives that pair explicitly and links to the paragraph defining its two fixed points.",
+        "row": 17
+      },
+      "70:q_0": {
+        "reason": "The symbol q_0 is the forward limit in the ordered pair (p_0,q_0) of Section 2. Row 17 gives that pair explicitly and links to the paragraph defining its two fixed points.",
+        "row": 17
+      },
+      "70:q_1": {
+        "reason": "The symbol q_1 is the forward limit in the ordered pair (p_1,q_1) of Section 2. Row 17 gives that pair explicitly and links to the paragraph defining its two fixed points.",
+        "row": 17
+      }
+    },
+    "source": "a5b6bad4f0c1061d033b68bc7b00a4af66e8a37af9892069265d1ebaef0e013c"
+  },
+  "source": "a5b6bad4f0c1061d033b68bc7b00a4af66e8a37af9892069265d1ebaef0e013c",
+  "version": "1.0"
+}

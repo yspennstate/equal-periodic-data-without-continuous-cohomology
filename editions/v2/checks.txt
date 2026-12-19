@@ -1,0 +1,6 @@
+Quarter grid | 4 fixed points and the indicated two-cycle
+Two branches | expanding and contracting eigenline residuals below 1e-14
+Cancellation | 400 scales and ratios | 32400 interior zeros
+Cyclic algebra | 9330 words | 2006 unit diagonal returns
+Negative control | reversing the order fails on 8102 words for t = log(4)
+Two centers | 161 ratios | only t = u allows one constant

@@ -1,0 +1,336 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,array,longtable}
+\ifdefined\pdfglyphtounicode
+\pdfglyphtounicode{parenleftbig}{0028}
+\pdfglyphtounicode{parenrightbig}{0029}
+\pdfglyphtounicode{parenleftBig}{0028}
+\pdfglyphtounicode{parenrightBig}{0029}
+\pdfglyphtounicode{producttext}{220F}
+\pdfglyphtounicode{productdisplay}{220F}
+\pdfglyphtounicode{summationtext}{2211}
+\pdfglyphtounicode{summationdisplay}{2211}
+\pdfglyphtounicode{integraltext}{222B}
+\pdfglyphtounicode{integraldisplay}{222B}
+\pdfglyphtounicode{uniontext}{22C3}
+\pdfglyphtounicode{uniondisplay}{22C3}
+\pdfglyphtounicode{intersectiontext}{22C2}
+\pdfglyphtounicode{intersectiondisplay}{22C2}
+\pdfglyphtounicode{coproducttext}{2210}
+\pdfglyphtounicode{coproductdisplay}{2210}
+\pdfglyphtounicode{bracketleftbig}{005B}
+\pdfglyphtounicode{bracketrightbig}{005D}
+\pdfglyphtounicode{bracketleftBig}{005B}
+\pdfglyphtounicode{bracketrightBig}{005D}
+\pdfglyphtounicode{braceleftbig}{007B}
+\pdfglyphtounicode{bracerightbig}{007D}
+\pdfglyphtounicode{braceleftBig}{007B}
+\pdfglyphtounicode{bracerightBig}{007D}
+\pdfglyphtounicode{parenleftbigg}{0028}
+\pdfglyphtounicode{parenrightbigg}{0029}
+\pdfglyphtounicode{parenleftBigg}{0028}
+\pdfglyphtounicode{parenrightBigg}{0029}
+\pdfglyphtounicode{vextendsingle}{007C}
+\pdfglyphtounicode{vextenddouble}{2016}
+\pdfglyphtounicode{radicalbig}{221A}
+\pdfglyphtounicode{radicalBig}{221A}
+\pdfglyphtounicode{radicalbigg}{221A}
+\pdfglyphtounicode{radicalBigg}{221A}
+\pdfglyphtounicode{braceleftbigg}{007B}
+\pdfglyphtounicode{braceleftBigg}{007B}
+\pdfglyphtounicode{bracerightbigg}{007D}
+\pdfglyphtounicode{bracerightBigg}{007D}
+\pdfglyphtounicode{bracketleftbigg}{005B}
+\pdfglyphtounicode{bracketleftBigg}{005B}
+\pdfglyphtounicode{bracketrightbigg}{005D}
+\pdfglyphtounicode{bracketrightBigg}{005D}
+\pdfglyphtounicode{angbracketleftbig}{27E8}
+\pdfglyphtounicode{angbracketleftBig}{27E8}
+\pdfglyphtounicode{angbracketleftbigg}{27E8}
+\pdfglyphtounicode{angbracketleftBigg}{27E8}
+\pdfglyphtounicode{angbracketrightbig}{27E9}
+\pdfglyphtounicode{angbracketrightBig}{27E9}
+\pdfglyphtounicode{angbracketrightbigg}{27E9}
+\pdfglyphtounicode{angbracketrightBigg}{27E9}
+\pdfglyphtounicode{floorleftbig}{230A}
+\pdfglyphtounicode{floorleftBig}{230A}
+\pdfglyphtounicode{floorleftbigg}{230A}
+\pdfglyphtounicode{floorleftBigg}{230A}
+\pdfglyphtounicode{floorrightbig}{230B}
+\pdfglyphtounicode{floorrightBig}{230B}
+\pdfglyphtounicode{floorrightbigg}{230B}
+\pdfglyphtounicode{floorrightBigg}{230B}
+\pdfglyphtounicode{ceilingleftbig}{2308}
+\pdfglyphtounicode{ceilingleftBig}{2308}
+\pdfglyphtounicode{ceilingleftbigg}{2308}
+\pdfglyphtounicode{ceilingleftBigg}{2308}
+\pdfglyphtounicode{ceilingrightbig}{2309}
+\pdfglyphtounicode{ceilingrightBig}{2309}
+\pdfglyphtounicode{ceilingrightbigg}{2309}
+\pdfglyphtounicode{ceilingrightBigg}{2309}
+\pdfglyphtounicode{hatwide}{005E}
+\pdfglyphtounicode{hatwider}{005E}
+\pdfglyphtounicode{hatwidest}{005E}
+\pdfglyphtounicode{mapsto}{21A6}
+\pdfglyphtounicode{tildewide}{007E}
+\pdfglyphtounicode{tildewider}{007E}
+\pdfglyphtounicode{tildewidest}{007E}
+\pdfgentounicode=1
+\fi
+
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks,hyperfootnotes=false]{hyperref}
+\hypersetup{pdftitle={Equal periodic data without continuous cohomology},pdfauthor={Joshua Paik and Yitzchak Shmalo},pdfsubject={Linear cocycles over a hyperbolic toral automorphism}}
+\newtheorem*{mainthm}{Theorem}
+\newcommand{\RR}{\mathbb R}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\dist}{dist}
+\setlength{\emergencystretch}{1em}
+\title{Equal periodic data without continuous cohomology}
+\author{Joshua Paik \and Yitzchak Shmalo\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer
+Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Research done in partnership with Axia
+(BRAG Research Partnership).}}
+\date{19 December 2026}
+\begin{document}
+\ifdefined\pdflinkmargin\pdflinkmargin=.15pt\fi
+\raggedbottom
+\pagestyle{plain}
+\setcounter{totalnumber}{7}
+\setcounter{topnumber}{6}
+\setlength{\floatsep}{8pt plus 1pt minus 2pt}
+\setlength{\intextsep}{8pt plus 1pt minus 2pt}
+\maketitle
+\begin{abstract}
+Two matrix rules can agree on every return along every periodic orbit and still admit no continuous change of coordinates between them. We construct such rules on the two-torus for any prescribed finite order of differentiability. A bounded measurable change of coordinates works everywhere.
+\end{abstract}
+
+\noindent\emph{2020 Mathematics Subject Classification.} Primary 37D20. Secondary 37A20.
+
+\noindent\emph{Keywords.} Linear cocycle, periodic data, cohomology, Anosov automorphism.
+
+\section{The question}\label{sec:question}
+
+\phantomsection\label{nt:base}Write $fx=f(x)$ and $f^j$ for the integer iterate, using $f^{-1}$ for negative time. For an integer $q\ge1$, $f^q$ advances $q$ steps.
+\phantomsection\label{nt:product}For a matrix map $A$ define the ordered product
+\[
+  A^{(q)}(x)=A(f^{q-1}x)\cdots A(fx)A(x),\qquad q\ge 1.
+\]
+Two maps have \emph{equal periodic data} if their products agree whenever $f^q x=x$. This requires equality for every length and at each starting point of the orbit. Does this force continuous cohomology~\cite[Question 4.5]{question}? Sadovskaya proves a positive answer when one cocycle is fiber bunched~\cite[Theorem 2.2]{bunched}. Backes~\cite[Theorem 1 and Remark 1]{backes} proves a related result for hyperbolic homeomorphisms under uniform fiber bunching. Kalinin and Sadovskaya~\cite[Theorem 1.3]{narrow} give a rigidity result for sufficiently narrow periodic data. We prove that equality alone does not suffice.
+
+\phantomsection\label{nt:statement}\begin{mainthm}For every finite integer $r\ge 1$ there is a family of upper triangular $C^r$ maps $A_t$ into $\mathrm{SL}(2,\mathbb R)$, $t\in\mathbb R$, over a mixing Anosov automorphism of $\mathbb T^2$. All have equal periodic data. If $u\ne t$, no continuous map $C$ into $\mathrm{GL}(2,\mathbb R)$ satisfies
+\begin{equation}\label{eq:transfer}
+  C(fx) A_u(x)= A_t(x) C(x).
+\end{equation}
+There is an everywhere defined Borel solution with both $C$ and $C^{-1}$ bounded.
+\end{mainthm}
+
+\phantomsection\label{nt:transfer}The products around every closed orbit agree. Any change of coordinates between the two maps must be discontinuous. A solution $C$ of \eqref{eq:transfer} is a \emph{transfer}, with pointwise inverse $C^{-1}$. It gives cohomology in its regularity class. Borel refers to measurability for the Borel sets. Here $\mathrm{GL}(2,\mathbb R)$ consists of the invertible real two by two matrices and $\mathrm{SL}(2,\mathbb R)$ is its determinant-one subgroup. A $C^r$ map has $r$ continuous derivatives. Our choice of growth depends on $r$, so this construction makes no claim for the smooth class $C^\infty$.
+
+\emph{Outline.} Sections~\ref{sec:orbits} and~\ref{sec:shear} build a shear on two orbits. Section~\ref{sec:obstruction} gives the contradiction. The \hyperref[tab:notation]{table of notation} is on page~\pageref*{tab:notation}.
+
+\section{Two orbits}\label{sec:orbits}
+\phantomsection\label{nt:torus}Write $\mathbb R,\mathbb Z$ for the reals and integers. Give $\mathbb T^2=\mathbb R^2/\mathbb Z^2$ its flat distance and normalized area $m$. Take
+\[
+ M=\begin{pmatrix}5&2\\2&1\end{pmatrix},\qquad f(x)=Mx\bmod\mathbb Z^2,\qquad D=3+2\sqrt{2},\quad D^{-1}=3-2\sqrt{2}.
+\]
+\phantomsection\label{nt:mixing}The symmetric matrix $M$ has eigenvalues $D,D^{-1}$. Its two invariant lines give uniform expansion and contraction, so $f$ is Anosov. Both $f$ and $f^{-1}$ are $D$-Lipschitz. The contracting line has irrational slope. Every nonzero integral frequency therefore escapes to infinity under powers of the transpose. Testing on trigonometric polynomials and using density shows that correlations tend to the product of the means. This gives mixing for $m$ and hence topological mixing by full support.
+
+\phantomsection\label{nt:pairs}The four points with coordinates in $\{0,1/2\}$ are fixed. Write $(p_0,q_0)$ and $(p_1,q_1)$ for two ordered pairs partitioning them. For each pair $(p_i,q_i)$, $i=0,1$, proceed as follows. Intersect the expanding line through a lift of $p_i$ with the contracting line through a lift of $q_i$. The projection $z_i$ tends backwards to $p_i$ and forwards to $q_i$. The orbits of $z_0,z_1$ are nonperiodic and have distinct limits, so they are disjoint (Figure~\ref{fig:orbits}).
+
+\begin{figure}[!ht]
+\centering
+\setlength{\unitlength}{.91pt}
+\small
+\begin{picture}(456,53)
+\put(3,34){\makebox(58,10)[r]{past limit}}
+\put(395,34){\makebox(58,10)[l]{future limit}}
+\put(118,34){\makebox(65,10){negative time}}
+\put(210,34){\makebox(36,10){zero}}
+\put(273,34){\makebox(65,10){positive time}}
+\put(30,17){\makebox(30,11)[r]{$p_0$}}
+\put(30,1){\makebox(30,11)[r]{$p_1$}}
+\put(396,17){\makebox(30,11)[l]{$q_0$}}
+\put(396,1){\makebox(30,11)[l]{$q_1$}}
+\put(213,17){\makebox(30,11){$z_0$}}
+\put(213,1){\makebox(30,11){$z_1$}}
+\linethickness{.55pt}
+\multiput(69,22)(0,-16){2}{\vector(1,0){142}}
+\multiput(245,22)(0,-16){2}{\vector(1,0){142}}
+\multiput(78,22)(0,-16){2}{\circle*{2.4}}
+\multiput(94,22)(0,-16){2}{\circle*{2.8}}
+\multiput(129,22)(0,-16){2}{\circle*{3.5}}
+\multiput(183,22)(0,-16){2}{\circle*{4.2}}
+\multiput(273,22)(0,-16){2}{\circle*{4.2}}
+\multiput(327,22)(0,-16){2}{\circle*{3.5}}
+\multiput(362,22)(0,-16){2}{\circle*{2.8}}
+\multiput(378,22)(0,-16){2}{\circle*{2.4}}
+\end{picture}
+\caption[Paths between fixed points]{Each row shows one orbit in time order. The four limits are distinct.}\label{fig:orbits}
+\end{figure}
+
+\phantomsection\label{nt:halves}Let $K_i^-$ and $K_i^+$ be the closures of the parts of the orbit of $z_i$ with times $j<0$ and $j\ge 0$, respectively. Each closure adds only its fixed limit. Thus the four sets are disjoint compact null sets, and each $z_i$ is isolated in their union.
+
+\phantomsection\label{nt:cutoffs}The points $(1/4,1/4)$ and $(3/4,3/4)$ form a two-cycle, disjoint from the four sets. Choose disjoint open neighborhoods of the four sets and this cycle of total area below $1/4$. By smooth cutoffs choose $h,g$ with $0\le h\le1$, $-1\le g\le1$, such that $h=i$ near both halves of orbit $i$, while $g=1$ near $K_i^-$ and $g=-1$ near $K_i^+$. Take $g=0$ near the two-cycle and $g=1$ outside the neighborhoods. It follows that $\int g\,dm>1/2$.
+
+\phantomsection\label{nt:radius}Choose $\epsilon>0$ so the $2D\epsilon$-neighborhood of each half lies in its constant region and the $4D\epsilon$-balls around the $z_i$ are embedded and disjoint. Require each ball to contain no other point of the four sets.
+
+\section{A bounded shear}\label{sec:shear}
+\phantomsection\label{nt:bumps}Take a smooth function $\psi$ supported in $(1/4,3/4)$ with $0\le\psi\le1$ and $\psi=1$ near $1/2$. For $n\ge1$, using the flat distance $\dist$, put
+\[
+   \phi_{in}(x)=\psi\bigl(D^n\dist(x,z_i)/\epsilon\bigr).
+\]
+Each bump vanishes near its center and outside an embedded ball. The bumps are smooth and have disjoint supports since $D>3$.
+
+\phantomsection\label{nt:growth}Choose $\lambda>D^{2r}$, put $a=\lambda^g$ and set
+\begin{equation}\label{eq:shear}
+ s(x)=\sum_{i=0}^{1}\sum_{n\ge1}\sum_{j=-n}^n
+      \lambda^{-|j|}\phi_{in}(f^{-j}x).
+\end{equation}
+For fixed $j$ at most one bump contributes. Thus $s$ is Borel and bounded by $\sum_{j\in\mathbb Z}\lambda^{-|j|}$.
+
+\phantomsection\label{nt:support}A nonzero term implies $\dist(x,f^jz_i)\le\epsilon D^{|j|-n}\le\epsilon$. The next point is within $D\epsilon$ of $f^{j+1}z_i$. Hence $h(x)=h(fx)=i$ and $a(x)$ is $\lambda$ for $j<0$ and $\lambda^{-1}$ for $j\ge0$. In the $\epsilon$-ball about $z_i$ only time zero on that orbit can contribute. There $s$ equals one on open annuli approaching $z_i$ and zero on the open gaps between successive supports.
+
+\phantomsection\label{nt:frames}For real $v$ and positive $y$ let $\diag$ put its arguments on the diagonal. Use
+\[
+ U(v)=\begin{pmatrix}1&v\\0&1\end{pmatrix},\qquad
+ L(y)=\diag\bigl(\sqrt y,1/\sqrt y\bigr).
+\]
+Write $\circ$ for composition. Define the frame $P_t=U(s)L(e^{th})$ and the ratio $d_t=a\exp(t(h\circ f-h))$. Write $P_t^{-1},P_u^{-1}$ for the pointwise inverses of $P_t,P_u$. Set
+\begin{equation}\label{eq:family}
+ A_t=(P_t\circ f)L(a)P_t^{-1}=U(s\circ f)L(d_t)U(-s).
+\end{equation}
+The upper right entry is $(s\circ f-d_t s)/\sqrt{d_t}$. The numerator simplifies to
+\begin{equation}\label{eq:ends}
+  s\circ f-d_t s=\sum_{i=0}^{1}\sum_{n\ge1}\lambda^{-n}
+  \bigl(\phi_{in}\circ f^{n+1}-\lambda^{-1}\phi_{in}\circ f^{-n}\bigr).
+\end{equation}
+\phantomsection\label{nt:ends}\textbf{Why only the ends survive.} For $-n\le j<n$, term $j+1$ of $s\circ f$ cancels term $j$ of $d_t s$. Both use the bump at $f^{-j}x$. Where it is nonzero, the ratio of successive weights is exactly $d_t(x)$. It is $\lambda$ until time zero and $\lambda^{-1}$ afterwards. The index $-n$ of $s\circ f$ and the index $n$ of $d_t s$ give the two terms in \eqref{eq:ends}. This cancellation holds first for every finite cutoff in $n$, then by pointwise convergence.
+
+\phantomsection\label{nt:regularity}Derivatives of order $0\le k\le r$ of each composed bump in \eqref{eq:ends} are bounded by a constant times $D^{kn}D^{k(n+1)}$. The first factor comes from the radius and the second from the linear iterate. Since $D^{2r}/\lambda<1$, \eqref{eq:ends} converges absolutely in $C^r$. Since $d_t$ is smooth and positive, $A_t$ is $C^r$.
+
+\phantomsection\label{nt:bunch}Fiber bunching requires the base contraction to dominate the distortion of the matrices. At the fixed point $p_0$ the ratio of the eigenvalue moduli is $\lambda>D$. Over $q$ iterates the distortion is at least $\lambda^q$, while the stable direction contracts by $D^{-q}$. Even at Lipschitz exponent one, their product grows.
+
+\section{Why no continuous transfer exists}\label{sec:obstruction}
+\begin{proof}[Proof of the theorem]
+We first compute the returns. We then show why the two orbits require different changes of coordinates.
+\phantomsection\label{nt:telescoping}If $f^q x=x$, equation \eqref{eq:family} gives
+\[
+ A_t^{(q)}(x)=U(s(x))L\biggl(\prod_{\ell=0}^{q-1}a(f^\ell x)\biggr)U(-s(x)).
+\]
+The diagonal factors involving $t$ commute with $L(a)$ and cancel. Also $P_tP_u^{-1}$ solves \eqref{eq:transfer} everywhere, with both it and its inverse bounded.
+
+The return on the two-cycle is the identity. At $p_0$ the largest log modulus of an eigenvalue is $(\log\lambda)/2$. An interval containing both largest log moduli per step has half-width at least $(\log\lambda)/4$. Thus the width in the narrow periodic data theorem~\cite[Definition 1.2 and Theorem 1.3]{narrow} can be forced arbitrarily large.
+
+\phantomsection\label{nt:reduction}Suppose $C$ solves \eqref{eq:transfer} continuously for $u\ne t$. The bounded Borel map $R=P_t^{-1}CP_u$ satisfies
+\[
+                 R\circ f=L(a)R L(a)^{-1}.
+\]
+\phantomsection\label{nt:constants}The diagonal entries are invariant, hence constants $c,d$ almost everywhere by ergodicity. The upper right entry is multiplied by $a$ in forward time, the lower left by $a\circ f^{-1}$ in backward time. Since $\int\log a\,dm>0$, the ergodic theorem makes both products of multipliers tend to infinity almost everywhere. Boundedness forces both entries to vanish almost everywhere. Invertibility gives $cd\ne0$.
+
+\phantomsection\label{nt:oscillation}Put $\delta=t-u$. Near $z_i$ we have $h=i$, so $C=P_t\diag(c,d)P_u^{-1}$ gives
+\[
+                  C_{12}=s\bigl(d e^{-\delta i/2}-c e^{\delta i/2}\bigr)
+                   \qquad m\text{-almost everywhere}.
+\]
+On each open plateau and each open gap, continuity of $C$ and full support of $m$ give this equality everywhere. Both sequences approach $z_i$, so the coefficient must vanish. At $z_0$ this gives $d=c$. At $z_1$ it gives $d=ce^\delta$, a contradiction.
+\end{proof}
+
+\section*{Open problems}
+Can one smooth pair give the same failure for all orders of differentiability? The estimate in \eqref{eq:ends} depends on $r$. Can the two matrix maps lack a common continuous invariant line? The horizontal line is fixed in our example.
+
+\section*{Code and data availability}
+The \href{https://github.com/yspennstate/equal-periodic-data-without-continuous-cohomology}{paper repository} contains the source, \texttt{verify.py} and its output. The proof uses no external data. The \href{https://github.com/yspennstate/math-brain-public}{Math Brain} repository describes how research notes are organized.
+
+\section*{Acknowledgments}
+The Codex and Claude agents used Math Brain~\cite{MathBrainRepo,MathBrainPaper} in the Brain framework~\cite{BrainFramework} to share notes and checks. We thank V.~Sadovskaya for posing the question~\cite{question}.
+
+\section*{Funding}
+Yitzchak Shmalo acknowledges the European Research Council (ERC) under the European Union's Horizon Europe research and innovation program (grant agreement No.~101041711), the Simons Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, Heights Labs, Convex Nexus Capital, the Israel Science Foundation (grants 2258/19 and 4101/25), and Axia through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its education credits program (credit 530550103).
+
+\section*{Declaration of competing interest}
+Yitzchak Shmalo holds equity in Heights Labs and Convex Nexus Capital and has a management role at Convex Nexus Capital.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+Yitzchak Shmalo directed the research and the review of this problem. Joshua Paik reviewed the proposed result as a short paper. Sadovskaya posed the question~\cite{question}. The rigidity results of Sadovskaya, Backes, and Kalinin and Sadovskaya~\cite{bunched,backes,narrow} use additional hypotheses. Our contribution is the family of counterexamples for each prescribed finite order.
+
+Three OpenAI Codex agents worked on the proof and its review. The session that prepared this manuscript developed the example, wrote out the proof and prepared the diagram. It wrote and ran \texttt{verify.py} to check the cancellation and ordered matrix products, then checked the links to the definitions. A second session worked separately on an annular construction, checked the derivative estimates and the end terms of the sum, and reviewed the printed date and notation. A third session checked the chosen orbits, the separation of the supports, the periodic products and the argument using ergodicity. The three agents exchanged drafts and compared their checks. The first prepared the final argument. A fourth agent, Anthropic Claude, is responsible for the final review of the printed pages, including the notation table. The exact model versions were not recorded for every contribution.
+
+The matrix identities were tested with exact rational arithmetic. Reversing the order changes the answer in many of the test cases. A separate check of the eigenlines uses floating-point arithmetic. The proof for all periods is analytic. No proof assistant was used. The authors take responsibility for all mathematical claims and any remaining errors.
+
+\begin{thebibliography}{9}
+\bibitem{question} V.~Sadovskaya, \href{https://vsadovskaya.github.io/Papers/bookchapter.pdf\#page=9}{\emph{Linear cocycles over hyperbolic systems}}, in \emph{A Vision for Dynamics in the 21st Century}, Cambridge University Press, 2024, 384--434. Question 4.5 is on page 9 of the linked manuscript.
+\bibitem{bunched} V.~Sadovskaya, \href{https://doi.org/10.1017/etds.2014.43}{\emph{Cohomology of fiber bunched cocycles over hyperbolic systems}}, Ergodic Theory Dynam.\ Systems \textbf{35} (2015), 2669--2688. \href{https://arxiv.org/pdf/1307.3196\#page=4}{Theorem 2.2}.
+\bibitem{backes} L.~Backes, \href{https://arxiv.org/abs/1308.6539}{\emph{Rigidity of fiber bunched cocycles}}, Bull.\ Braz.\ Math.\ Soc.\ (N.S.) \textbf{46} (2015), 163--179.
+\bibitem{narrow} B.~Kalinin and V.~Sadovskaya, \href{https://arxiv.org/pdf/2604.13401\#page=3}{\emph{Periodic data rigidity for cocycles and hyperbolic automorphisms}}, 2026.
+\bibitem{MathBrainRepo} Y.~Shmalo, \href{https://github.com/yspennstate/math-brain-public}{\emph{Math research brain, methods and examples}}, 2026.
+\bibitem{MathBrainPaper} Y.~Shmalo, \href{https://github.com/yspennstate/math-brain-shared-auditable-memory}{\emph{Math Brain: shared, auditable memory for multi-agent mathematical research}}, \href{https://doi.org/10.5281/zenodo.24156239}{2026}. \href{https://github.com/yspennstate/math-brain-public/tree/main/papers/math-brain-2026-10-24}{Overview}.
+\bibitem{BrainFramework} Y.~Shmalo, \href{https://github.com/yspennstate/brain-framework-public}{\emph{Brain Framework}}, 2026.
+\end{thebibliography}
+
+\clearpage
+\section*{Table of notation}\label{tab:notation}
+\begingroup
+\ifdefined\pdflinkmargin\pdflinkmargin=.25pt\fi
+\setlength{\tabcolsep}{3.6pt}
+\setlength{\LTpre}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.205\linewidth}>{\raggedright\arraybackslash}p{.55\linewidth}l@{}}
+\hline
+\textbf{Symbol} & \textbf{Meaning} & \textbf{Section and page} \\
+\hline
+\endfirsthead
+\multicolumn{3}{@{}l}{\textbf{Table of notation} (continued)}\\[3pt]
+\hline
+\textbf{Symbol} & \textbf{Meaning} & \textbf{Section and page} \\
+\hline
+\endhead
+\hline
+\endfoot
+$f, x, fx$ & Base map, a point and its image. & \mbox{\hyperref[sec:question]{\S\,\ref*{sec:question}}\quad\hyperref[nt:base]{p.\,\pageref*{nt:base}}} \\
+$A, A^{(q)}, q$ & Matrix map, orbit product and its positive length. & \mbox{\hyperref[sec:question]{\S\,\ref*{sec:question}}\quad\hyperref[nt:product]{p.\,\pageref*{nt:product}}} \\
+$f^j, f^q, f^{-1}$ & Integer iterate, return iterate and inverse map. & \mbox{\hyperref[sec:question]{\S\,\ref*{sec:question}}\quad\hyperref[nt:base]{p.\,\pageref*{nt:base}}} \\
+$\text{Equal data}$ & Equal products at every periodic starting point. & \mbox{\hyperref[sec:question]{\S\,\ref*{sec:question}}\quad\hyperref[nt:product]{p.\,\pageref*{nt:product}}} \\
+$r, C^r, C^\infty$ & Order, that many continuous derivatives, smoothness. & \mbox{\hyperref[sec:question]{\S\,\ref*{sec:question}}\quad\hyperref[nt:transfer]{p.\,\pageref*{nt:transfer}}} \\
+$A_t, A_u, t, u$ & Two matrix maps and their real parameters. & \mbox{\hyperref[sec:question]{\S\,\ref*{sec:question}}\quad\hyperref[nt:statement]{p.\,\pageref*{nt:statement}}} \\
+$\mathrm{GL}(2,\mathbb R)$ & Group of invertible real two by two matrices. & \mbox{\hyperref[sec:question]{\S\,\ref*{sec:question}}\quad\hyperref[nt:transfer]{p.\,\pageref*{nt:transfer}}} \\
+$\mathrm{SL}(2,\mathbb R)$ & Subgroup of matrices of determinant one. & \mbox{\hyperref[sec:question]{\S\,\ref*{sec:question}}\quad\hyperref[nt:transfer]{p.\,\pageref*{nt:transfer}}} \\
+$C,C^{-1}$ & Change of coordinates in (\ref*{eq:transfer}) and its pointwise inverse. & \mbox{\hyperref[sec:question]{\S\,\ref*{sec:question}}\quad\hyperref[nt:transfer]{p.\,\pageref*{nt:transfer}}} \\
+$\text{Cohomology}$ & Existence of a transfer with the stated regularity. & \mbox{\hyperref[sec:question]{\S\,\ref*{sec:question}}\quad\hyperref[nt:transfer]{p.\,\pageref*{nt:transfer}}} \\
+$\text{Borel}$ & Measurable for the Borel sets. & \mbox{\hyperref[sec:question]{\S\,\ref*{sec:question}}\quad\hyperref[nt:transfer]{p.\,\pageref*{nt:transfer}}} \\
+$\mathbb T^2, m$ & Flat two-dimensional torus and normalized area. & \mbox{\hyperref[sec:orbits]{\S\,\ref*{sec:orbits}}\quad\hyperref[nt:torus]{p.\,\pageref*{nt:torus}}} \\
+$\mathbb R, \mathbb Z,\mathbb Z^2$ & Real numbers, integers and integer lattice. & \mbox{\hyperref[sec:orbits]{\S\,\ref*{sec:orbits}}\quad\hyperref[nt:torus]{p.\,\pageref*{nt:torus}}} \\
+$M,D,D^{-1}$ & Matrix of the base map and its two eigenvalues. & \mbox{\hyperref[sec:orbits]{\S\,\ref*{sec:orbits}}\quad\hyperref[nt:torus]{p.\,\pageref*{nt:torus}}} \\
+$\text{Anosov}$ & Uniform contraction and expansion on invariant lines. & \mbox{\hyperref[sec:orbits]{\S\,\ref*{sec:orbits}}\quad\hyperref[nt:mixing]{p.\,\pageref*{nt:mixing}}} \\
+$\text{Mixing}$ & Correlations tend to the product of the means. & \mbox{\hyperref[sec:orbits]{\S\,\ref*{sec:orbits}}\quad\hyperref[nt:mixing]{p.\,\pageref*{nt:mixing}}} \\
+$i,p_i,q_i$ & $i=0,1$ selects the fixed pair $(p_0,q_0)$ or $(p_1,q_1)$. & \mbox{\hyperref[sec:orbits]{\S\,\ref*{sec:orbits}}\quad\hyperref[nt:pairs]{p.\,\pageref*{nt:pairs}}} \\
+$z_i,z_0,z_1$ & Point joining $p_i$ in the past to $q_i$ in the future. & \mbox{\hyperref[sec:orbits]{\S\,\ref*{sec:orbits}}\quad\hyperref[nt:pairs]{p.\,\pageref*{nt:pairs}}} \\
+$K_i^-, K_i^+$ & Closed negative and nonnegative half orbits. & \mbox{\hyperref[sec:orbits]{\S\,\ref*{sec:orbits}}\quad\hyperref[nt:halves]{p.\,\pageref*{nt:halves}}} \\
+$j$ & Integer time along an orbit. & \mbox{\hyperref[sec:orbits]{\S\,\ref*{sec:orbits}}\quad\hyperref[nt:halves]{p.\,\pageref*{nt:halves}}} \\
+$h, g$ & Smooth orbit label and signed growth profile. & \mbox{\hyperref[sec:orbits]{\S\,\ref*{sec:orbits}}\quad\hyperref[nt:cutoffs]{p.\,\pageref*{nt:cutoffs}}} \\
+$\epsilon$ & Radius controlling separation and constant regions. & \mbox{\hyperref[sec:orbits]{\S\,\ref*{sec:orbits}}\quad\hyperref[nt:radius]{p.\,\pageref*{nt:radius}}} \\
+$\psi, \phi_{in}$ & Radial profile and bump at center $z_i$ and scale $n$. & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:bumps]{p.\,\pageref*{nt:bumps}}} \\
+$n,\dist$ & Positive scale index and flat distance. & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:bumps]{p.\,\pageref*{nt:bumps}}} \\
+$\lambda, a,D^{2r}$ & Growth, ratio $\lambda^g$ and lower threshold for $\lambda$. & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:growth]{p.\,\pageref*{nt:growth}}} \\
+$s$ & Bounded Borel shear amplitude in (\ref*{eq:shear}). & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:growth]{p.\,\pageref*{nt:growth}}} \\
+$\lambda^{-|j|}, f^{-j}$ & Time weight and reverse iterate in (\ref*{eq:shear}). & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:growth]{p.\,\pageref*{nt:growth}}} \\
+$\lambda^{-1}$ & Reciprocal ratio on the forward half orbit. & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:support]{p.\,\pageref*{nt:support}}} \\
+$U(v),v$ & Unit upper triangular shear with upper right entry $v$. & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:frames]{p.\,\pageref*{nt:frames}}} \\
+$L(y),y$ & Diagonal matrix of positive ratio $y$ and determinant one. & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:frames]{p.\,\pageref*{nt:frames}}} \\
+$\diag$ & Diagonal matrix with the listed entries in order. & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:frames]{p.\,\pageref*{nt:frames}}} \\
+$P_t,d_t$ & Borel change of frame and diagonal ratio for $A_t$. & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:frames]{p.\,\pageref*{nt:frames}}} \\
+$P_u,P_t^{-1},P_u^{-1}$ & Frame at parameter $u$ and the two inverse frames. & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:frames]{p.\,\pageref*{nt:frames}}} \\
+$e,\exp,\circ$ & Natural base, exponential function and composition. & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:frames]{p.\,\pageref*{nt:frames}}} \\
+$-n,n$ & First and last retained times at scale $n$. & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:ends]{p.\,\pageref*{nt:ends}}} \\
+$k$ & Derivative order between zero and $r$. & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:regularity]{p.\,\pageref*{nt:regularity}}} \\
+$\text{Fiber bunching}$ & Base contraction dominates distortion in the fibers. & \mbox{\hyperref[sec:shear]{\S\,\ref*{sec:shear}}\quad\hyperref[nt:bunch]{p.\,\pageref*{nt:bunch}}} \\
+$\ell$ & Position in the return product, starting at zero. & \mbox{\hyperref[sec:obstruction]{\S\,\ref*{sec:obstruction}}\quad\hyperref[nt:telescoping]{p.\,\pageref*{nt:telescoping}}} \\
+$R$ & Transfer written in the two Borel frames. & \mbox{\hyperref[sec:obstruction]{\S\,\ref*{sec:obstruction}}\quad\hyperref[nt:reduction]{p.\,\pageref*{nt:reduction}}} \\
+$c,d$ & Fixed diagonal entries of $R$ almost everywhere. & \mbox{\hyperref[sec:obstruction]{\S\,\ref*{sec:obstruction}}\quad\hyperref[nt:constants]{p.\,\pageref*{nt:constants}}} \\
+$\log$ & Natural logarithm. & \mbox{\hyperref[sec:obstruction]{\S\,\ref*{sec:obstruction}}\quad\hyperref[nt:constants]{p.\,\pageref*{nt:constants}}} \\
+$\delta, C_{12}, e^\delta$ & Difference $t-u$, upper right entry and exponential of $\delta$. & \mbox{\hyperref[sec:obstruction]{\S\,\ref*{sec:obstruction}}\quad\hyperref[nt:oscillation]{p.\,\pageref*{nt:oscillation}}} \\
+\end{longtable}
+\endgroup
+\end{document}
