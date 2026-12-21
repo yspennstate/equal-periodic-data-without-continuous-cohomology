@@ -1,5 +1,7 @@
 # Equal periodic data without continuous cohomology
 
+Zenodo: [10.5281/zenodo.25408391](https://doi.org/10.5281/zenodo.25408391)
+
 **Two rules move arrows around a surface. Start with the same arrow and travel around any closed route. The two final arrows always match, in length and direction. Can a continuous change of coordinates make them agree at every step?**
 
 **In general, no.** Even when the rules have as many continuous derivatives as you specify in advance, the required change of coordinates can be forced to jump.
